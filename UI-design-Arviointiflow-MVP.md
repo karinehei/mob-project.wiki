@@ -90,11 +90,21 @@ Tama sivu kuvaa arviointipolun minimiversion (MVP) kayttajakokemuksen, ruutukoht
 
 ### Kaytto-ohjeet (MVP)
 
-- Kayta CTA-painikkeissa ensisijaisesti yhdistelmaa `primary + onPrimary`.
-- Kayta `surface` korttitaustoissa ja `background` sivun runkotaustassa.
-- Pida vertikaalinen rytmi 8px-askelilla (`sm`, `md`, `lg`, `xl`).
-- Priorisoi `body` leipatekstiin, `caption` metadataan ja `h2/title` otsikoihin.
-- Virhe- ja onnistumistilat: `error` ja `success` vain tilaviestintaan, ei primaariksi brandeiksi.
+| Teema | Do | Dont |
+|---|---|---|
+| CTA-varit | Kayta `primary + onPrimary` ensisijaisissa nappuloissa | Ala kayta `background`-varia paapainikkeessa |
+| Pinta- ja taustavari | Kayta `surface` korteille, `background` ruudun rungolle | Ala sekoita satunnaisia uusia harmaita ilman tokenia |
+| Spacing-rytmi | Kayta 8px-gridia (`sm`, `md`, `lg`, `xl`) | Ala kayta irrallisia arvoja kuten 10, 14 tai 22 ilman syyta |
+| Typografiahierarkia | `title/h2` otsikoihin, `body` leipatekstiin, `caption` metadataan | Ala kayta samaa tyyliasteikkoa kaikille tekstielementeille |
+| Tilavarit | Kayta `success` ja `error` vain tilaviestintaan | Ala kayta statusvareja brandikorostuksina |
+
+#### Nopea tarkistuslista ennen mergea
+
+- [ ] Ensisijainen CTA on `primary`-taustalla ja teksti `onPrimary`.
+- [ ] Kortit kayttavat `surface`-taustaa ja reunat tulevat tokenista `border`.
+- [ ] Spacing noudattaa token-asteikkoa (`xs`...`xl`), ei ad hoc -px arvoja.
+- [ ] Otsikko/leipateksti/metatieto kayttavat oikeaa typografiatokenia.
+- [ ] Virhe- ja onnistumistiloissa kaytetaan `error` / `success` johdonmukaisesti.
 
 ## UX-periaatteet
 
