@@ -1,4 +1,4 @@
-# UI-design: Arviointiflow (MVP) + Väritys/typografia/spacing
+# UI-design: Arviointiflow (MVP)
 
 Tämä sivu kuvaa arviointipolun minimiversion (MVP) käyttäjäkokemuksen, ruutukohtaiset vastuut ja keskeiset UI-periaatteet.
 
