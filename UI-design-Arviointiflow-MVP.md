@@ -10,33 +10,33 @@ Tama sivu kuvaa arviointipolun minimiversion (MVP) kayttajakokemuksen, ruutukoht
 
 ## MVP-flow (kayttajapolku)
 
-1. **Home**: kayttaja aloittaa arvioinnin.
-2. **Study/Sample vaihe**: nayte ja kysymykset naytetaan yhdessa selkeassa nakymassa.
-3. **Evaluation**: vastaukset annetaan (asteikko + mahdollinen monivalinta).
-4. **Tallennus**: palvelukerros tallentaa yhden naytteen arvioinnin.
-5. **Seuraava nayte tai valmis**: flow jatkuu seuraavaan naytteeseen, kunnes kaikki on arvioitu.
-6. **Taustatiedot + koonti**: session lopussa tallennetaan kokonaisuus.
+```mermaid
+flowchart LR
+  A[Home] --> B[Study / Sample]
+  B --> C[Evaluation]
+  C --> D[Tallennus]
+  D --> E{Lisaanayte?}
+  E -- Kyllä --> B
+  E -- Ei --> F[Taustatiedot + koonti]
+```
+
+| Vaihe | Kayttajan tavoite | UI-signaali | Valmis kun |
+|---|---|---|---|
+| 1. Home | aloittaa arviointi | paacall-to-action + aktiivinen kysely | kayttaja painaa "Aloita arviointi" |
+| 2. Study / Sample | tunnistaa nayte ja tehtava | naytekoodi + eteneminen | kayttaja siirtyy arviointiin |
+| 3. Evaluation | antaa vastaukset | asteikko/monivalinta + pakolliset kentat | validit vastaukset syotetty |
+| 4. Tallennus | varmistaa datan talteenotto | loading/disabled tila + palauteteksti | tallennus onnistuu |
+| 5. Seuraava nayte tai valmis | jatkaa tai paattaa kierros | automaattinen reititys seuraavaan vaiheeseen | kaikki naytteet kasitelty |
+| 6. Taustatiedot + koonti | viimeistelee session | taustatietolomake + valmis-tila | koonti tallennettu |
 
 ## Ruutukohtaiset UI-vaatimukset
 
-### Home
-
-- ensisijainen CTA: "Aloita arviointi"
-- toissijainen CTA: "Hallinnoi kyselya" (admin-rooli)
-- nayta aktiivinen kyselyn nimi, jos saatavilla
-
-### Study / Evaluation
-
-- naytekoodi selkeasti ylapaan (esim. "Nayte 451")
-- etenemisindikaattori (esim. "2 / 5")
-- yksi kysymysryhma kerrallaan, mutta kaikki olennaiset kontrollit samalla ruudulla
-- painike "Seuraava" aktiivinen vasta kun pakolliset vastaukset annettu
-
-### Virhe- ja lataustilat
-
-- latauksessa nayta yksinkertainen loading-tila
-- verkko/tallennusvirheessa nayta yksi selkea virheviesti + "Yrita uudelleen"
-- valta teknista terminologiaa kayttajaviestissa
+| Screen/tila | Must-have elementit | UX-check |
+|---|---|---|
+| Home | ensisijainen CTA "Aloita arviointi", toissijainen "Hallinnoi kyselya", aktiivinen kyselyn nimi | paatoiminto loytyy alle 3 sekunnissa |
+| Study / Evaluation | naytekoodi ylapaan, eteneminen (esim. 2/5), pakolliset kysymykset selkeasti | "Seuraava" aktivoituu vain validilla syotteella |
+| Lataustila | yksinkertainen loading-indikaattori ja selite | kayttaja ymmartaa etta sovellus toimii |
+| Virhetila | yksi selkea virheviesti + "Yrita uudelleen" | ei teknista debug-tekstiä kayttajalle |
 
 ## Komponenttitaso (MVP)
 
