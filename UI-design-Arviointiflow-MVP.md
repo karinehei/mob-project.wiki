@@ -46,6 +46,46 @@ Tama sivu kuvaa arviointipolun minimiversion (MVP) kayttajakokemuksen, ruutukoht
   - asteikkokysymys (0-10)
   - monivalinta (multiSelect)
 
+## Design tokens: varitys / typografia / spacing
+
+### Varipaletti (src/theme/colors.ts)
+
+- `background`: `#FAF3E0` (sivujen perustausta)
+- `surface`: `#FFFFFF` (kortit ja nostetut pinnat)
+- `surfaceMuted`: `#F4EFE6` (hillitty tausta esim. info-banneri)
+- `primary`: `#1C2520` (ensisijainen CTA / korostus)
+- `onPrimary`: `#FFFFFF` (teksti primary-taustalla)
+- `textPrimary`: `#1C2520`
+- `textSecondary`: `#3A4540`
+- `textMuted`: `#6B7280`
+- `border`: `#DED9CE`
+- `success`: `#10B981`
+- `error`: `#EF4444`
+
+### Typografia (src/theme/typography.ts)
+
+- `title`: 28/34, weight 700, letterSpacing -0.5
+- `h2`: 18/24, weight 700
+- `body`: 16/24, weight 500
+- `caption`: 13/18, weight 600
+- `button`: 17/22, weight 700, letterSpacing 0.5
+
+### Spacing-scale (src/theme/spacing.ts)
+
+- `xs`: 4
+- `sm`: 8
+- `md`: 16
+- `lg`: 24
+- `xl`: 32
+
+### Kaytto-ohjeet (MVP)
+
+- Kayta CTA-painikkeissa ensisijaisesti yhdistelmaa `primary + onPrimary`.
+- Kayta `surface` korttitaustoissa ja `background` sivun runkotaustassa.
+- Pida vertikaalinen rytmi 8px-askelilla (`sm`, `md`, `lg`, `xl`).
+- Priorisoi `body` leipatekstiin, `caption` metadataan ja `h2/title` otsikoihin.
+- Virhe- ja onnistumistilat: `error` ja `success` vain tilaviestintaan, ei primaariksi brandeiksi.
+
 ## UX-periaatteet
 
 - **Yhden tehtavan ruutu:** jokainen ruutu ohjaa yhteen paatoimintoon
