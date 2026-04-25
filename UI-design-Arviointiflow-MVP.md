@@ -66,19 +66,27 @@ Tama sivu kuvaa arviointipolun minimiversion (MVP) kayttajakokemuksen, ruutukoht
 
 ### Typografia (src/theme/typography.ts)
 
-- `title`: 28/34, weight 700, letterSpacing -0.5
-- `h2`: 18/24, weight 700
-- `body`: 16/24, weight 500
-- `caption`: 13/18, weight 600
-- `button`: 17/22, weight 700, letterSpacing 0.5
+| Token | Asetukset | Preview (suuntaa antava) | Tyypillinen kaytto |
+|---|---|---|---|
+| `title` | 28/34, 700, ls -0.5 | # Nayteotsikko / Sample Title | paanakyma, hero-otsikot |
+| `h2` | 18/24, 700 | ## Valiotsikko / Section Heading | osio-otsikot |
+| `body` | 16/24, 500 | Tavallinen leipateksti mobiilinakymaan. | selitteet, sisaltoteksti |
+| `caption` | 13/18, 600 | Pieni metadata-teksti | apu- ja metatieto |
+| `button` | 17/22, 700, ls 0.5 | **ALOITA ARVIOINTI** | CTA-tekstit |
+
+> Huom: GitHub Wiki ei renderoi tarkkaa fonttiperhetta tai pixel-perfect kokoa kuten sovellus, joten preview on visuaalinen suunta.
 
 ### Spacing-scale (src/theme/spacing.ts)
 
-- `xs`: 4
-- `sm`: 8
-- `md`: 16
-- `lg`: 24
-- `xl`: 32
+| Token | Px | Visualisoitu mitta (suhteellinen) | Kaytto |
+|---|---:|---|---|
+| `xs` | 4 | `▮` | tiheimmat valit, icon + label |
+| `sm` | 8 | `▮▮` | pienet valit, rivit |
+| `md` | 16 | `▮▮▮▮` | perusvalit |
+| `lg` | 24 | `▮▮▮▮▮▮` | kortin sisaiset valit |
+| `xl` | 32 | `▮▮▮▮▮▮▮▮` | osioiden valinen rytmi |
+
+8px-grid-ajattelu: `sm=1x`, `md=2x`, `lg=3x`, `xl=4x`.
 
 ### Kaytto-ohjeet (MVP)
 
