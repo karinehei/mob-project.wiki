@@ -1,5 +1,3 @@
-# mob-project Wiki
-
 Tervetuloa projektin wikiin. Tämä dokumentaatio kokoaa yhteen arkkitehtuurin, kehityksen peruskäytännöt, datamallin sekä laadunvarmistuksen.
 
 ## Sisällysluettelo
