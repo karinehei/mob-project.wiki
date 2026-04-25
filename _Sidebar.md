@@ -4,7 +4,7 @@
 - [Arkkitehtuuri](Architecture)
 - [UI-design: Arviointiflow (MVP) + Väritys/typografia/spacing](UI-design-Arviointiflow-MVP)
 - [Käännökset (i18n)](Kaannokset-i18n)
-- [Vaatimuskartta (Task -> toteutus)](Vaatimuskartta-Task)
+- [Vaatimuskartta (Task -> toteutus)](Vaatimuskartta (Task -> toteutus))
 - [Release checklist](Release-Checklist)
 - [Kehitysympäristö ja ajaminen](Setup-and-Development)
 - [Data ja Firebase](Data-and-Firebase)
