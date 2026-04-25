@@ -50,17 +50,19 @@ Tama sivu kuvaa arviointipolun minimiversion (MVP) kayttajakokemuksen, ruutukoht
 
 ### Varipaletti (src/theme/colors.ts)
 
-- `background`: `#FAF3E0` (sivujen perustausta)
-- `surface`: `#FFFFFF` (kortit ja nostetut pinnat)
-- `surfaceMuted`: `#F4EFE6` (hillitty tausta esim. info-banneri)
-- `primary`: `#1C2520` (ensisijainen CTA / korostus)
-- `onPrimary`: `#FFFFFF` (teksti primary-taustalla)
-- `textPrimary`: `#1C2520`
-- `textSecondary`: `#3A4540`
-- `textMuted`: `#6B7280`
-- `border`: `#DED9CE`
-- `success`: `#10B981`
-- `error`: `#EF4444`
+| Token | Hex | Nayte | Kaytto |
+|---|---|---|---|
+| `background` | `#FAF3E0` | ![](https://singlecolorimage.com/get/FAF3E0/24x24) | sivujen perustausta |
+| `surface` | `#FFFFFF` | ![](https://singlecolorimage.com/get/FFFFFF/24x24) | kortit ja nostetut pinnat |
+| `surfaceMuted` | `#F4EFE6` | ![](https://singlecolorimage.com/get/F4EFE6/24x24) | hillitty tausta (info-banneri) |
+| `primary` | `#1C2520` | ![](https://singlecolorimage.com/get/1C2520/24x24) | ensisijainen CTA / korostus |
+| `onPrimary` | `#FFFFFF` | ![](https://singlecolorimage.com/get/FFFFFF/24x24) | teksti primary-taustalla |
+| `textPrimary` | `#1C2520` | ![](https://singlecolorimage.com/get/1C2520/24x24) | paateksti |
+| `textSecondary` | `#3A4540` | ![](https://singlecolorimage.com/get/3A4540/24x24) | toissijainen teksti |
+| `textMuted` | `#6B7280` | ![](https://singlecolorimage.com/get/6B7280/24x24) | metadata / hillitty teksti |
+| `border` | `#DED9CE` | ![](https://singlecolorimage.com/get/DED9CE/24x24) | reunaviivat |
+| `success` | `#10B981` | ![](https://singlecolorimage.com/get/10B981/24x24) | onnistumistila |
+| `error` | `#EF4444` | ![](https://singlecolorimage.com/get/EF4444/24x24) | virhetila |
 
 ### Typografia (src/theme/typography.ts)
 
