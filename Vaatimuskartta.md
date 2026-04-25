@@ -1,5 +1,3 @@
-# Vaatimuskartta (Task -> toteutus)
-
 Tama sivu mapittaa annetun tehtavan vaatimukset projektin nykyiseen toteutukseen.
 
 ## Tiivistelma
